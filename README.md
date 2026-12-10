@@ -4,6 +4,7 @@ Full Stack Developer with experience in **B2B SaaS**, **scalable architecture** 
 I like building products end to end, from the backend and the data to the desktop app on your screen,
 and I approach technology with a polymath mindset.
 
+<a href="https://nihilleaf.com" target="_blank"><img src="https://img.shields.io/badge/Portfolio-nihilleaf.com-256B34?style=for-the-badge" alt="Portfolio: nihilleaf.com"></a>
 <a href="https://www.linkedin.com/in/thiagocacio" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:nihilleaf@gmail.com"><img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
 
